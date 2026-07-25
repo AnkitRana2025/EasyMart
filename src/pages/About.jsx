@@ -7,7 +7,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import Navbar from "../component/layout/Navbar";
-import Footer from "../component/layout/footer";
+import Footer from "../component/layout/Footer";
 import AppRouters from "../routers/AppRouters";
 
 const About = () => {

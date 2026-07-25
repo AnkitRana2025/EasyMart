@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import ProductCard from "../component/sections/ProductCard";
 import Navbar from "../component/layout/Navbar";
-import Footer from "../component/layout/footer";
+import Footer from "../component/layout/Footer";
 import AppRouters from "../routers/AppRouters";
 
 const Shop = () => {
